@@ -33,7 +33,7 @@ fi
 npm run --silent build
 rm -f release-notes.md
 
-git add package.json package-lock.json README.md index.html CHANGELOG.md dist
+git add package.json package-lock.json README.md index.html CHANGELOG.md themes.html dist
 git diff --cached --quiet || git commit --quiet -m "release: v$version"
 git tag -a "v$version" -m "v$version"
 git push --quiet origin main "v$version"

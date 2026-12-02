@@ -1,0 +1,16 @@
+/* yearn theme: Holly — snow-white paper, pine ink, vivid berry-red accent, red-to-green hero */
+:root {
+  --y-bg: light-dark(#faf8f3, #15321f);
+  --y-surface: light-dark(#ffffff, #1a3b27);
+  --y-fg: light-dark(#0a2414, #f6f1e8);
+  --y-accent: light-dark(#d0101f, #ff7078);
+  --y-ink: light-dark(#14532d, #f6f1e8);
+  --y-on-ink: light-dark(#faf8f3, #15321f);
+  --y-highlight: light-dark(#ffd3d1, rgba(255, 92, 102, 0.32));
+  --y-danger: #e0182a;
+  --y-pre-bg: light-dark(#0a2414, #0c1f13);
+  --y-pre-fg: #f6f1e8;
+  --y-footer-bg: #14532d;
+  --y-hero-from: light-dark(#ffcfcc, #8a1624);
+  --y-hero-to: light-dark(#c2e8cb, #2a8a4c);
+}

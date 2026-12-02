@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Rocky Mountain — after the National Parks palette "RockyMtn" (kevinsblake/NatParksPalettes).
+   Palette: #274c31 #a3aeb5 #2f4b6a #8f8081 #3f7156 #6f89a7 #5b5443
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#eaeff6, #101e14);
+  --y-surface: light-dark(#fafbfd, #172e1d);
+  --y-fg: light-dark(#132518, #e6edf4);
+  --y-accent: light-dark(#2f4b6a, #7c9fc5);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#132518, #e6edf4);
+  --y-on-ink: light-dark(#eaeff6, #101e14);
+  --y-highlight: light-dark(#f9e5b4, rgba(235, 187, 71, 0.3));
+  --y-pre-bg: light-dark(#132518, #0a140d);
+  --y-pre-fg: #e6edf4;
+  --y-footer-bg: #0c180f;
+  --y-hero-from: light-dark(#f7eac9, #1c3623);
+  --y-hero-to: light-dark(#b1cff1, #6a624e);
+}

@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Torres — after the National Parks palette "Torres" (kevinsblake/NatParksPalettes).
+   Palette: #2f397a #7391bd #894846 #e9988c #535260 #b7a7a6 #785838 #c68d61 #4f6008 #93995c
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8e9e7, #0d0f21);
+  --y-surface: light-dark(#fdfaf9, #131732);
+  --y-fg: light-dark(#101328, #f6e7e4);
+  --y-accent: light-dark(#865630, #c68d61);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#101328, #f6e7e4);
+  --y-on-ink: light-dark(#f8e9e7, #0d0f21);
+  --y-highlight: light-dark(#f9d2b4, rgba(235, 142, 71, 0.3));
+  --y-pre-bg: light-dark(#101328, #090a16);
+  --y-pre-fg: #f6e7e4;
+  --y-footer-bg: #0a0c1a;
+  --y-hero-from: light-dark(#c9dcf7, #171c3b);
+  --y-hero-to: light-dark(#f1cdb1, #3b567d);
+}

@@ -4,4 +4,8 @@
     <loc>https://yearn.ope.cool/</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://yearn.ope.cool/themes.html</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>

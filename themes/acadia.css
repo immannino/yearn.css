@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Acadia — after the National Parks palette "Acadia" (kevinsblake/NatParksPalettes).
+   Palette: #212e52 #444e7e #8087aa #b7abbc #f9ece8 #fcc893 #feb424 #fd8700 #d8511d
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8ebe7, #0d1221);
+  --y-surface: light-dark(#fdfaf9, #141c31);
+  --y-fg: light-dark(#101628, #f6e8e4);
+  --y-accent: light-dark(#924e00, #fd8700);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#101628, #f6e8e4);
+  --y-on-ink: light-dark(#f8ebe7, #0d1221);
+  --y-highlight: light-dark(#f9d9b4, rgba(235, 158, 71, 0.3));
+  --y-pre-bg: light-dark(#101628, #090c16);
+  --y-pre-fg: #f6e8e4;
+  --y-footer-bg: #0a0e19;
+  --y-hero-from: light-dark(#c9d6f7, #17213a);
+  --y-hero-to: light-dark(#f1d3b1, #354983);
+}

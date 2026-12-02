@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Yellowstone — after the National Parks palette "Yellowstone" (kevinsblake/NatParksPalettes).
+   Palette: #0067a2 #dfcb91 #cb7223 #289a84 #7fa4c2 #af7e56
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f4e7, #0d1a21);
+  --y-surface: light-dark(#fdfcf9, #132732);
+  --y-fg: light-dark(#0b212d, #f6f1e4);
+  --y-accent: light-dark(#97551a, #db8131);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#0b212d, #f6f1e4);
+  --y-on-ink: light-dark(#f8f4e7, #0d1a21);
+  --y-highlight: light-dark(#b4f9eb, rgba(71, 235, 203, 0.3));
+  --y-pre-bg: light-dark(#0b212d, #081116);
+  --y-pre-fg: #f6f1e4;
+  --y-footer-bg: #0a141a;
+  --y-hero-from: light-dark(#c9e3f7, #142e3d);
+  --y-hero-to: light-dark(#f1cfb1, #3b5f7c);
+}

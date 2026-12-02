@@ -1,0 +1,15 @@
+/* yearn theme: Snowfall — silver and white, quiet slate ink, one steel-blue accent */
+:root {
+  --y-bg: light-dark(#f2f5f8, #12161b);
+  --y-surface: light-dark(#ffffff, #1a2027);
+  --y-fg: light-dark(#1b2430, #eef2f6);
+  --y-accent: light-dark(#2f5f96, #8fb8e6);
+  --y-ink: light-dark(#1b2430, #eef2f6);
+  --y-on-ink: light-dark(#f2f5f8, #12161b);
+  --y-highlight: light-dark(#dbe7f3, rgba(143, 184, 230, 0.26));
+  --y-pre-bg: light-dark(#1b2430, #0a0d10);
+  --y-pre-fg: #eef2f6;
+  --y-footer-bg: #1b2430;
+  --y-hero-from: light-dark(#ffffff, #1f2933);
+  --y-hero-to: light-dark(#d5e0ea, #4a5f75);
+}

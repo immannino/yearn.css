@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Death Valley — after the National Parks palette "DeathValley" (kevinsblake/NatParksPalettes).
+   Palette: #8c2b0e #c5692d #feb359 #132f5b #435f90 #68434e #b47e83
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f0e7, #0d1521);
+  --y-surface: light-dark(#fdfbf9, #131f32);
+  --y-fg: light-dark(#0b182d, #f6eee4);
+  --y-accent: light-dark(#945101, #feb359);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#0b182d, #f6eee4);
+  --y-on-ink: light-dark(#f8f0e7, #0d1521);
+  --y-highlight: light-dark(#f9d9b4, rgba(235, 160, 71, 0.3));
+  --y-pre-bg: light-dark(#0b182d, #080e16);
+  --y-pre-fg: #f6eee4;
+  --y-footer-bg: #0a101a;
+  --y-hero-from: light-dark(#c9dbf7, #14243d);
+  --y-hero-to: light-dark(#f1d4b1, #255093);
+}

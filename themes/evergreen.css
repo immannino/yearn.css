@@ -1,0 +1,15 @@
+/* yearn theme: Evergreen — green-heavy, with gold highlights, red links and white cards */
+:root {
+  --y-bg: light-dark(#ebf3eb, #0a1a10);
+  --y-surface: light-dark(#fafcf7, #12281a);
+  --y-fg: light-dark(#0b2a1a, #eef3e6);
+  --y-accent: light-dark(#a61b22, #ecc968);
+  --y-ink: light-dark(#0f4a2a, #ecc968);
+  --y-on-ink: light-dark(#f4f8ef, #0a1a10);
+  --y-highlight: light-dark(#f5de8c, rgba(236, 201, 104, 0.3));
+  --y-pre-bg: light-dark(#0b2a1a, #06110a);
+  --y-pre-fg: #eef3e6;
+  --y-footer-bg: #0b3320;
+  --y-hero-from: light-dark(#b9dec1, #0c2a18);
+  --y-hero-to: light-dark(#f3dc8c, #1f6b3a);
+}

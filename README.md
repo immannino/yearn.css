@@ -1,10 +1,10 @@
 # yearn.css
 
-A classless stylesheet for websites that feel a little more human. Write plain, semantic HTML and get soft gradients, film grain, serif headlines, pill buttons, dark mode and nine swappable themes. No classes required.
+A classless stylesheet for websites that feel a little more human. Write plain, semantic HTML and get soft gradients, film grain, serif headlines, pill buttons, dark mode and 50 swappable themes. No classes required.
 
 **[Live demo →](https://yearn.ope.cool/)**
 
-![yearn.css in nine themes](assets/themes.jpg)
+![yearn.css in nine of its themes](assets/themes.jpg)
 
 ## Quick start
 
@@ -90,6 +90,14 @@ A theme is a small stylesheet loaded **after** yearn.css:
 | `sharebuilder` | ShareBuilder 401k brand: navy, green and sky blue, Work Sans |
 
 Every theme has light and dark variants and passes WCAG AA contrast in both.
+
+See every theme, light and dark, on the **[theme gallery](https://yearn.ope.cool/themes.html)**.
+
+**Winter:** `holly`, `peppermint`, `wintergreen`, `evergreen`, `yule`, `nutcracker`, `gingerbread`, `aurora`, `borealis`, `frost`, `snowfall`.
+
+**National Parks:** one theme per palette in [NatParksPalettes](https://github.com/kevinsblake/NatParksPalettes) by Kevin S. Blake (MIT): `acadia`, `arches`, `arches-2`, `banff`, `bryce-canyon`, `capitol-reef`, `chamonix`, `crater-lake`, `cuyahoga`, `death-valley`, `denali`, `everglades`, `glacier`, `grand-canyon`, `haleakala`, `iguazu-falls`, `kings-canyon`, `lake-nakuru`, `olympic`, `redwood`, `rocky-mountain`, `saguaro`, `smoky-mountains`, `south-downs`, `torres`, `triglav`, `wind-cave`, `volcanoes`, `yellowstone`, `yosemite`. They set headings in Bitter and body text in Source Sans 3 (loaded from Google Fonts), as stand-ins for the NPS typefaces, which aren't on Google Fonts.
+
+The demo's theme picker also has a **Random** option.
 
 ### Make your own
 

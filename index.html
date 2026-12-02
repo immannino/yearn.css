@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>yearn.css — a classless CSS library with gradients, grain and themes</title>
-  <meta name="description" content="yearn.css is a classless stylesheet: write plain semantic HTML and get soft gradients, film grain, serif headlines, pill buttons, dark mode and 9 swappable themes. One link tag, no classes.">
+  <meta name="description" content="yearn.css is a classless stylesheet: write plain semantic HTML and get soft gradients, film grain, serif headlines, pill buttons, dark mode and 50 swappable themes. One link tag, no classes.">
   <meta name="author" content="Tony Mannino">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://yearn.ope.cool/">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="yearn.css">
   <meta property="og:title" content="yearn.css — a classless CSS library">
-  <meta property="og:description" content="Write plain HTML, get soft gradients, film grain, serif headlines and 9 swappable themes. No classes required.">
+  <meta property="og:description" content="Write plain HTML, get soft gradients, film grain, serif headlines and 50 swappable themes. No classes required.">
   <meta property="og:url" content="https://yearn.ope.cool/">
   <meta property="og:image" content="https://yearn.ope.cool/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="yearn.css — a classless CSS library">
-  <meta name="twitter:description" content="Write plain HTML, get soft gradients, film grain, serif headlines and 9 swappable themes.">
+  <meta name="twitter:description" content="Write plain HTML, get soft gradients, film grain, serif headlines and 50 swappable themes.">
   <meta name="twitter:image" content="https://yearn.ope.cool/assets/og.png">
   <meta name="twitter:image:alt" content="yearn.css — a classless stylesheet. Soft gradients, film grain, serif headlines and swappable themes.">
 
@@ -80,6 +80,7 @@
       <a href="#"><strong>yearn</strong></a>
       <ul>
         <li><a href="#themes" aria-current="page">Themes</a></li>
+        <li><a href="themes.html">All 50</a></li>
         <li><a href="#features">Features</a></li>
         <li><a href="#typography">Type</a></li>
         <li><a href="#forms">Forms</a></li>
@@ -107,6 +108,7 @@
         <li><a href="?theme=candy" data-theme-file="candy">Candy</a></li>
         <li><a href="?theme=arc" data-theme-file="arc">Arc</a></li>
         <li><a href="?theme=sharebuilder" data-theme-file="sharebuilder">ShareBuilder</a></li>
+        <li><a href="?theme=random" data-theme-file="random">Random</a></li>
       </ul>
     </nav>
   </header>
@@ -133,7 +135,7 @@
       <hgroup>
         <h5>Themes</h5>
         <h2>Same shapes, <em>different</em> weather</h2>
-        <p>Every theme sets its own paper, ink, accent and hero gradient — in both light and dark mode. Pick one to restyle this whole page.</p>
+        <p>Every theme sets its own paper, ink, accent and hero gradient — in both light and dark mode. Pick one to restyle this whole page, or <a href="themes.html">browse all 50 themes</a>.</p>
       </hgroup>
       <article>
         <div style="display:flex;gap:6px;margin-bottom:1rem"><span style="flex:3;height:44px;border-radius:10px;background:linear-gradient(180deg,#96d0ff 55%,#ffc1fd)"></span><span style="flex:1;border-radius:10px;background:#eeeee7;border:1px solid #0001"></span><span style="flex:1;border-radius:10px;background:#0c50ff"></span></div>
@@ -188,6 +190,12 @@
         <h3>ShareBuilder</h3>
         <p>Navy, green and sky blue with Work Sans headings. Yellow buttons in dark mode.</p>
         <p><button data-theme-file="sharebuilder">Try ShareBuilder</button></p>
+      </article>
+      <article>
+        <div style="display:flex;gap:6px;margin-bottom:1rem"><span style="flex:1;height:44px;border-radius:10px;background:#b3121f"></span><span style="flex:1;border-radius:10px;background:#14532d"></span><span style="flex:1;border-radius:10px;background:#0f2b1c"></span><span style="flex:1;border-radius:10px;background:#6e7f95"></span></div>
+        <h3>41 more</h3>
+        <p>Winter reds and greens, auroras, and one theme per National Park palette.</p>
+        <p><a href="themes.html" role="button">Browse all themes</a></p>
       </article>
     </section>
 
@@ -420,6 +428,7 @@
     <label>Theme
       <select id="theme-picker">
         <option value="">Default</option>
+        <option value="random">Random</option>
         <option value="mint">Mint</option>
         <option value="dusk">Dusk</option>
         <option value="ember">Ember</option>
@@ -427,7 +436,52 @@
         <option value="mono">Mono</option>
         <option value="candy">Candy</option>
         <option value="arc">Arc</option>
-        <option value="sharebuilder">ShareBuilder</option>
+        <option value="sharebuilder">Sharebuilder</option>
+        <optgroup label="Winter">
+        <option value="holly">Holly</option>
+        <option value="peppermint">Peppermint</option>
+        <option value="wintergreen">Wintergreen</option>
+        <option value="evergreen">Evergreen</option>
+        <option value="yule">Yule</option>
+        <option value="nutcracker">Nutcracker</option>
+        <option value="gingerbread">Gingerbread</option>
+        <option value="aurora">Aurora</option>
+        <option value="borealis">Borealis</option>
+        <option value="frost">Frost</option>
+        <option value="snowfall">Snowfall</option>
+        </optgroup>
+        <optgroup label="National Parks">
+        <option value="acadia">Acadia</option>
+        <option value="arches-2">Arches 2</option>
+        <option value="arches">Arches</option>
+        <option value="banff">Banff</option>
+        <option value="bryce-canyon">Bryce Canyon</option>
+        <option value="capitol-reef">Capitol Reef</option>
+        <option value="chamonix">Chamonix</option>
+        <option value="crater-lake">Crater Lake</option>
+        <option value="cuyahoga">Cuyahoga</option>
+        <option value="death-valley">Death Valley</option>
+        <option value="denali">Denali</option>
+        <option value="everglades">Everglades</option>
+        <option value="glacier">Glacier</option>
+        <option value="grand-canyon">Grand Canyon</option>
+        <option value="haleakala">Haleakala</option>
+        <option value="iguazu-falls">Iguazu Falls</option>
+        <option value="kings-canyon">Kings Canyon</option>
+        <option value="lake-nakuru">Lake Nakuru</option>
+        <option value="olympic">Olympic</option>
+        <option value="redwood">Redwood</option>
+        <option value="rocky-mountain">Rocky Mountain</option>
+        <option value="saguaro">Saguaro</option>
+        <option value="smoky-mountains">Smoky Mountains</option>
+        <option value="south-downs">South Downs</option>
+        <option value="torres">Torres</option>
+        <option value="triglav">Triglav</option>
+        <option value="volcanoes">Volcanoes</option>
+        <option value="wind-cave">Wind Cave</option>
+        <option value="yellowstone">Yellowstone</option>
+        <option value="yosemite">Yosemite</option>
+        </optgroup>
       </select>
     </label>
     <label>Mode
@@ -476,6 +530,10 @@
     // Themes are plain stylesheets loaded after yearn.css.
     const picker = document.getElementById('theme-picker');
     function useTheme(name) {
+      if (name === "random") {
+        const all = [...picker.options].map((o) => o.value).filter((v) => v && v !== "random");
+        name = all[Math.floor(Math.random() * all.length)];
+      }
       picker.value = name;
 
       // Gradient and accent presets override a theme, so clear them to show it as designed.

@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Kings Canyon — after the National Parks palette "KingsCanyon" (kevinsblake/NatParksPalettes).
+   Palette: #613921 #a77652 #f2c27b #aac9ed #44637d #8e949f
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f1e7, #21140d);
+  --y-surface: light-dark(#fdfcf9, #321f13);
+  --y-fg: light-dark(#2a190e, #f6efe4);
+  --y-accent: light-dark(#89570e, #f2c27b);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#2a190e, #f6efe4);
+  --y-on-ink: light-dark(#f8f1e7, #21140d);
+  --y-highlight: light-dark(#f9ddb4, rgba(235, 169, 71, 0.3));
+  --y-pre-bg: light-dark(#2a190e, #160e08);
+  --y-pre-fg: #f6efe4;
+  --y-footer-bg: #1a100a;
+  --y-hero-from: light-dark(#c9dff7, #3d2415);
+  --y-hero-to: light-dark(#f1d7b1, #255893);
+}
