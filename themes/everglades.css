@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Everglades — after the National Parks palette "Everglades" (kevinsblake/NatParksPalettes).
+   Palette: #345023 #596c0b #83a102 #003b68 #426f86 #7a712f
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f5f8e7, #0d1821);
+  --y-surface: light-dark(#fcfdf9, #132532);
+  --y-fg: light-dark(#0b1e2d, #f3f6e4);
+  --y-accent: light-dark(#5a6f01, #83a102);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#0b1e2d, #f3f6e4);
+  --y-on-ink: light-dark(#f5f8e7, #0d1821);
+  --y-highlight: light-dark(#ecf9b4, rgba(204, 235, 71, 0.3));
+  --y-pre-bg: light-dark(#0b1e2d, #081016);
+  --y-pre-fg: #f3f6e4;
+  --y-footer-bg: #0a131a;
+  --y-hero-from: light-dark(#c9e3f7, #142c3d);
+  --y-hero-to: light-dark(#e5f1b1, #256393);
+}

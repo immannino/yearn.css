@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Denali — after the National Parks palette "Denali" (kevinsblake/NatParksPalettes).
+   Palette: #20223e #3f3f7b #278192 #00b089 #2eea8c #8ff7bd
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#e7f8ef, #10111e);
+  --y-surface: light-dark(#f9fdfb, #17192d);
+  --y-fg: light-dark(#131425, #e4f6ec);
+  --y-accent: light-dark(#0c733f, #2eea8c);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#131425, #e4f6ec);
+  --y-on-ink: light-dark(#e7f8ef, #10111e);
+  --y-highlight: light-dark(#b4f9d6, rgba(71, 235, 153, 0.3));
+  --y-pre-bg: light-dark(#131425, #0a0b14);
+  --y-pre-fg: #e4f6ec;
+  --y-footer-bg: #0c0d18;
+  --y-hero-from: light-dark(#c9c9f7, #1c1e36);
+  --y-hero-to: light-dark(#b1f1d1, #3e3e79);
+}

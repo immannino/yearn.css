@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Haleakala — after the National Parks palette "Halekala" (kevinsblake/NatParksPalettes).
+   Palette: #722710 #a3844d #675243 #a85017 #838baa
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#edeef3, #21110d);
+  --y-surface: light-dark(#fafbfc, #321a13);
+  --y-fg: light-dark(#2d130b, #eaebf0);
+  --y-accent: light-dark(#9b4a15, #e2752e);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#2d130b, #eaebf0);
+  --y-on-ink: light-dark(#edeef3, #21110d);
+  --y-highlight: light-dark(#b4c2f9, rgba(71, 105, 235, 0.3));
+  --y-pre-bg: light-dark(#2d130b, #160c08);
+  --y-pre-fg: #eaebf0;
+  --y-footer-bg: #1a0e0a;
+  --y-hero-from: light-dark(#c9d3f7, #3d1e14);
+  --y-hero-to: light-dark(#f1cab1, #4b526d);
+}

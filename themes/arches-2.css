@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Arches 2 — after the National Parks palette "Arches2" (kevinsblake/NatParksPalettes).
+   Palette: #3a1f46 #7f4b89 #b46db3 #e3a5d6 #f3dae4
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8e8ee, #1a0e20);
+  --y-surface: light-dark(#fdf9fb, #281530);
+  --y-fg: light-dark(#201127, #f6e4eb);
+  --y-accent: light-dark(#894688, #bb7aba);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#201127, #f6e4eb);
+  --y-on-ink: light-dark(#f8e8ee, #1a0e20);
+  --y-highlight: light-dark(#f9b4ea, rgba(235, 71, 200, 0.3));
+  --y-pre-bg: light-dark(#201127, #120915);
+  --y-pre-fg: #f6e4eb;
+  --y-footer-bg: #150b19;
+  --y-hero-from: light-dark(#e9c9f7, #2f1939);
+  --y-hero-to: light-dark(#f1b1f0, #69387f);
+}

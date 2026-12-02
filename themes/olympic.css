@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Olympic — after the National Parks palette "Olympic" (kevinsblake/NatParksPalettes).
+   Palette: #3a4330 #426737 #75871b #bab97d #faf3ce #fde16a #f9b40e #e88c23 #a25933
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f5e7, #171b13);
+  --y-surface: light-dark(#fdfdf9, #23281d);
+  --y-fg: light-dark(#1c2117, #f6f3e4);
+  --y-accent: light-dark(#845e03, #f9b40e);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#1c2117, #f6f3e4);
+  --y-on-ink: light-dark(#f8f5e7, #171b13);
+  --y-highlight: light-dark(#f9e5b4, rgba(235, 187, 71, 0.3));
+  --y-pre-bg: light-dark(#1c2117, #0f120d);
+  --y-pre-fg: #f6f3e4;
+  --y-footer-bg: #12150f;
+  --y-hero-from: light-dark(#d4f7c9, #293022);
+  --y-hero-to: light-dark(#f1deb1, #4d7840);
+}

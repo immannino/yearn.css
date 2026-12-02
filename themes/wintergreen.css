@@ -1,0 +1,17 @@
+/* yearn theme: Wintergreen — Evergreen's deep green paper with Peppermint's candy-cane red and white.
+   Made for dark mode; light mode is a pale mint with the same red. */
+:root {
+  --y-bg: light-dark(#eaf5ec, #0f2b1c);
+  --y-surface: light-dark(#ffffff, #143823);
+  --y-fg: light-dark(#0a2a17, #fdf6f3);
+  --y-accent: light-dark(#c8102e, #ff7886);
+  --y-ink: light-dark(#b30f27, #d81e3a);
+  --y-on-ink: #ffffff;
+  --y-highlight: light-dark(#ffd3d9, rgba(255, 110, 124, 0.3));
+  --y-danger: #e0183a;
+  --y-pre-bg: light-dark(#0a2a17, #08180f);
+  --y-pre-fg: #fdf6f3;
+  --y-footer-bg: #0a2417;
+  --y-hero-from: light-dark(#ffffff, #0f3a22);
+  --y-hero-to: light-dark(#bfe6c8, #c8102e);
+}

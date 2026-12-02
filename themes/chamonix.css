@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Chamonix — after the National Parks palette "Chamonix" (kevinsblake/NatParksPalettes).
+   Palette: #008ff8 #b6aa0d #e2c2a2 #e23b0e #f2c621 #196689
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f5e7, #0d1b21);
+  --y-surface: light-dark(#fdfcf9, #132832);
+  --y-fg: light-dark(#0b222d, #f6f2e4);
+  --y-accent: light-dark(#0069b6, #189dff);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#0b222d, #f6f2e4);
+  --y-on-ink: light-dark(#f8f5e7, #0d1b21);
+  --y-highlight: light-dark(#b4dcf9, rgba(71, 166, 235, 0.3));
+  --y-pre-bg: light-dark(#0b222d, #081216);
+  --y-pre-fg: #f6f2e4;
+  --y-footer-bg: #0a151a;
+  --y-hero-from: light-dark(#f7e0c9, #14303d);
+  --y-hero-to: light-dark(#b1d6f1, #8c5c2c);
+}

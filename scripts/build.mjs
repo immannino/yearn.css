@@ -39,3 +39,5 @@ for (const name of await readdir(path.join(root, 'themes'))) {
   const css = await readFile(path.join(root, 'themes', name), 'utf8');
   await write(path.join(dist, 'themes', name.replace(/\.css$/, '.min.css')), minify(name, css));
 }
+
+await import('./themes-page.mjs');

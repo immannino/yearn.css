@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Capitol Reef — after the National Parks palette "CapitolReef" (kevinsblake/NatParksPalettes).
+   Palette: #291919 #532a34 #7c5467 #878195 #aeb2b7 #d4d9dd
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f5ebed, #1d1111);
+  --y-surface: light-dark(#fcfafb, #2b1a1a);
+  --y-fg: light-dark(#231515, #f3e7ea);
+  --y-accent: light-dark(#532a34, #bf808f);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#231515, #f3e7ea);
+  --y-on-ink: light-dark(#f5ebed, #1d1111);
+  --y-highlight: light-dark(#f9b4d4, rgba(235, 71, 149, 0.3));
+  --y-pre-bg: light-dark(#231515, #130c0c);
+  --y-pre-fg: #f3e7ea;
+  --y-footer-bg: #160e0e;
+  --y-hero-from: light-dark(#f7c9df, #331f1f);
+  --y-hero-to: light-dark(#f1b1c1, #6d4a5b);
+}

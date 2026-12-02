@@ -1,0 +1,17 @@
+/* yearn theme: Yule — made for dark mode. Deep fir, gold links, red buttons, firelit hero.
+   Light mode is candle-warm parchment. */
+:root {
+  --y-bg: light-dark(#f7f1de, #0d1a13);
+  --y-surface: light-dark(#fffaea, #15281d);
+  --y-fg: light-dark(#121f10, #f4ebd0);
+  --y-accent: light-dark(#8a1c1c, #f2c452);
+  --y-on-accent: light-dark(#ffffff, #1a1405);
+  --y-ink: light-dark(#1f5a35, #c0302a);
+  --y-on-ink: light-dark(#f7f1de, #ffffff);
+  --y-highlight: light-dark(#f3d77a, rgba(242, 196, 82, 0.28));
+  --y-pre-bg: light-dark(#1c2b1a, #080f0b);
+  --y-pre-fg: #f4ebd0;
+  --y-footer-bg: #0b1a10;
+  --y-hero-from: light-dark(#d9e5c0, #14301f);
+  --y-hero-to: light-dark(#f0c98f, #8a1f1f);
+}

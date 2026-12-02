@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Yosemite — after the National Parks palette "Yosemite" (kevinsblake/NatParksPalettes).
+   Palette: #293633 #3d5051 #6b7f7f #87a1c7 #516b95 #304f7d
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#eaeff5, #141a19);
+  --y-surface: light-dark(#fafbfd, #1e2725);
+  --y-fg: light-dark(#18201e, #e7ecf4);
+  --y-accent: light-dark(#304f7d, #7698cb);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#18201e, #e7ecf4);
+  --y-on-ink: light-dark(#eaeff5, #141a19);
+  --y-highlight: light-dark(#b4d0f9, rgba(71, 138, 235, 0.3));
+  --y-pre-bg: light-dark(#18201e, #0d1110);
+  --y-pre-fg: #e7ecf4;
+  --y-footer-bg: #0f1413;
+  --y-hero-from: light-dark(#c9dbf7, #232e2c);
+  --y-hero-to: light-dark(#b1cbf1, #415577);
+}

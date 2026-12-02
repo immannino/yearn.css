@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Grand Canyon — after the National Parks palette "GrandCanyon" (kevinsblake/NatParksPalettes).
+   Palette: #521e0f #9c593e #dda569 #3f4330 #8e7e3c #2a4866 #6592b0
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f0e7, #21110d);
+  --y-surface: light-dark(#fdfbf9, #321a13);
+  --y-fg: light-dark(#2d130b, #f6ede4);
+  --y-accent: light-dark(#8d5820, #dda569);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#2d130b, #f6ede4);
+  --y-on-ink: light-dark(#f8f0e7, #21110d);
+  --y-highlight: light-dark(#f9d7b4, rgba(235, 156, 71, 0.3));
+  --y-pre-bg: light-dark(#2d130b, #160b08);
+  --y-pre-fg: #f6ede4;
+  --y-footer-bg: #1a0d0a;
+  --y-hero-from: light-dark(#c9e0f7, #3d1e14);
+  --y-hero-to: light-dark(#f1d2b1, #365c82);
+}

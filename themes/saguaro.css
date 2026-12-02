@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Saguaro — after the National Parks palette "Saguaro" (kevinsblake/NatParksPalettes).
+   Palette: #127088 #c85729 #92874b #cd8a39 #ac3414 #57643c
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f0e7, #21110d);
+  --y-surface: light-dark(#fdfbf9, #321913);
+  --y-fg: light-dark(#2d120b, #f6eee4);
+  --y-accent: light-dark(#a64822, #db774e);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#2d120b, #f6eee4);
+  --y-on-ink: light-dark(#f8f0e7, #21110d);
+  --y-highlight: light-dark(#f9d9b4, rgba(235, 161, 71, 0.3));
+  --y-pre-bg: light-dark(#2d120b, #160b08);
+  --y-pre-fg: #f6eee4;
+  --y-footer-bg: #1a0d0a;
+  --y-hero-from: light-dark(#c9eef7, #3d1d14);
+  --y-hero-to: light-dark(#f1c4b1, #257c93);
+}

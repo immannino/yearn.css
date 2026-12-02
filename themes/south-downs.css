@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: South Downs — after the National Parks palette "SouthDowns" (kevinsblake/NatParksPalettes).
+   Palette: #948d2a #d5b44d #89a4bf #f1d6b6 #9b8358 #577291
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#f8f0e7, #11171d);
+  --y-surface: light-dark(#fdfbf9, #1a222b);
+  --y-fg: light-dark(#151c23, #f6eee4);
+  --y-accent: light-dark(#77611c, #d5b44d);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#151c23, #f6eee4);
+  --y-on-ink: light-dark(#f8f0e7, #11171d);
+  --y-highlight: light-dark(#f9e8b4, rgba(235, 195, 71, 0.3));
+  --y-pre-bg: light-dark(#151c23, #0b0f13);
+  --y-pre-fg: #f6eee4;
+  --y-footer-bg: #0d1216;
+  --y-hero-from: light-dark(#c9dff7, #1f2833);
+  --y-hero-to: light-dark(#f1e2b1, #455a73);
+}

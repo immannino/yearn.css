@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* yearn theme: Glacier — after the National Parks palette "Glacier" (kevinsblake/NatParksPalettes).
+   Palette: #01353d #088096 #58b3c7 #7ad4e4 #b8fcfc
+   Bitter and Source Sans 3 stand in for the NPS typefaces (Rawlinson and Frutiger). */
+:root {
+  --y-font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --y-font-serif: "Bitter", Georgia, serif;
+  --y-heading-weight: 600;
+
+  --y-bg: light-dark(#e7f8f8, #0d1f21);
+  --y-surface: light-dark(#f9fdfd, #132e32);
+  --y-fg: light-dark(#0b282d, #e4f6f6);
+  --y-accent: light-dark(#076f83, #0badcb);
+  --y-on-accent: light-dark(#ffffff, #0b0b0b);
+  --y-ink: light-dark(#0b282d, #e4f6f6);
+  --y-on-ink: light-dark(#e7f8f8, #0d1f21);
+  --y-highlight: light-dark(#b4ecf9, rgba(71, 205, 235, 0.3));
+  --y-pre-bg: light-dark(#0b282d, #081416);
+  --y-pre-fg: #e4f6f6;
+  --y-footer-bg: #0a181a;
+  --y-hero-from: light-dark(#c9eff7, #14383d);
+  --y-hero-to: light-dark(#b1e7f1, #2e7989);
+}
