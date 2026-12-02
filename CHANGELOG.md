@@ -3,6 +3,11 @@
 All notable changes to yearn.css. This project follows [Semantic Versioning](https://semver.org/):
 a theme or token rename is a breaking change.
 
+## 0.1.2 — 2026-12-02
+
+- feat: optional yearn.js helpers (click to copy, toasts)
+- ci: deploy GitHub Pages from a workflow
+
 ## 0.1.1 — 2026-12-02
 
 - feat: winter and National Parks themes, theme gallery page
