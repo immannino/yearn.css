@@ -3,6 +3,13 @@
 All notable changes to yearn.css. This project follows [Semantic Versioning](https://semver.org/):
 a theme or token rename is a breaking change.
 
+## 0.1.1 — 2026-12-02
+
+- feat: winter and National Parks themes, theme gallery page
+- Bump actions/checkout from 4 to 7
+- Bump actions/setup-node from 4 to 7
+- Add Dependabot updates with CI-gated auto-merge
+
 ## 0.1.0 — 2026-10-28
 
 First release.

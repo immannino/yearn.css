@@ -11,7 +11,7 @@ A classless stylesheet for websites that feel a little more human. Write plain, 
 Add one line to your `<head>`:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.0/dist/yearn.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.1/dist/yearn.min.css">
 ```
 
 Or download [`yearn.css`](yearn.css) and link it locally. Then write HTML:
@@ -73,8 +73,8 @@ These are attributes, not classes, and all of them are optional.
 A theme is a small stylesheet loaded **after** yearn.css:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.0/dist/yearn.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.0/dist/themes/dusk.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.1/dist/yearn.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.1/dist/themes/dusk.min.css">
 ```
 
 | Theme | Feel |
