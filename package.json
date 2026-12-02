@@ -23,6 +23,7 @@
   "main": "yearn.css",
   "files": [
     "yearn.css",
+    "yearn.js",
     "themes/",
     "dist/"
   ],
@@ -32,6 +33,7 @@
     "release": "sh scripts/tag-release.sh"
   },
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "lightningcss": "^1.30.1"
   }
 }

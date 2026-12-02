@@ -120,6 +120,45 @@ You only set base colors. Text shades, fills, borders, glass and focus rings are
 
 Check a new theme with `npm run contrast -- my-theme`.
 
+## Optional JS helpers
+
+`yearn.js` is a 1.6 KB (gzipped), dependency-free script for two small conveniences. The styles for them are already in `yearn.css`, and everything is an attribute, so there are still no classes.
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.1/dist/yearn.min.js" defer></script>
+```
+
+**Click to copy.** Put `data-copy` on any element:
+
+```html
+<button data-copy="hello@example.com">Copy email</button>
+<code data-copy>hello@example.com</code>            <!-- copies its own text -->
+<button data-copy-target="#token">Copy token</button> <!-- copies another element or input -->
+<pre data-copy><code>…</code></pre>                  <!-- adds a Copy button in the corner -->
+```
+
+| Attribute | Effect |
+|---|---|
+| `data-copy="text"` | Text to copy. Leave the value empty to copy the element's own text. |
+| `data-copy-target="#id"` | Copy another element's text (or an input's value). |
+| `data-copy-toast="Copied!"` | Custom toast message, or `off` for none. |
+| `data-copied-label="Copied"` | Swap a button's label for 1.5 s after copying. |
+
+Every copy sets `data-copied` on the element for 1.5 s so you can style it. Elements that aren't buttons or links become keyboard-focusable. If the Clipboard API is unavailable (plain `http://`), it falls back to `execCommand`.
+
+**Toasts.** A pill that stacks at the bottom of the screen, above dialogs, and follows the theme:
+
+```html
+<button data-toast="Saved" data-toast-type="success">Save</button>
+<script>
+  yearn.toast("Something went wrong", { type: "danger", duration: 5000 });
+</script>
+```
+
+`type` is `info`, `success`, `warning` or `danger`. `duration` is in milliseconds (default 3500; `0` keeps it until clicked). Hovering pauses the timer. Add `data-position="top"` to the `[data-toasts]` element to move the stack to the top. Toasts are announced to screen readers, and `danger` toasts use `role="alert"`.
+
+`yearn.copy(textOrElement, { toast })` returns a promise for a boolean. If you add content after page load, call `yearn.init(container)` so new `<pre data-copy>` blocks get their button.
+
 ## Fonts
 
 `yearn.css` and `dist/yearn.min.css` load [Inter](https://rsms.me/inter/), [Newsreader](https://fonts.google.com/specimen/Newsreader) and [DM Mono](https://fonts.google.com/specimen/DM+Mono) from Google Fonts. Two ways to make that faster:
