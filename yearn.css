@@ -22,6 +22,8 @@
  *   form[role=search]             single-line pill search bar
  *   input[role=switch]            toggle switch
  *   h5 / h6, hgroup > p:first-child  mono "eyebrow" labels
+ *
+ * Optional helpers (see yearn.js): data-copy, data-toast, yearn.toast().
  */
 
 /* ------------------------------------------------------------------ */
@@ -1471,6 +1473,117 @@ dialog form[method="dialog"] {
     opacity: 0;
     transform: translateY(8px) scale(0.97);
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Helpers (optional; pair with yearn.js)                              */
+/*                                                                     */
+/*   [data-copy]     click to copy; [data-copied] is set for 1.5s       */
+/*   pre[data-copy]  gets a Copy button in its corner                  */
+/*   [data-toasts]   the toast stack that yearn.toast() creates        */
+/* ------------------------------------------------------------------ */
+
+[data-copy]:not(button, input, textarea, select) {
+  cursor: copy;
+}
+[data-copy]:is(code, kbd, samp):hover {
+  background: var(--y-fill-hover);
+}
+[data-copy][data-copied]:is(code, kbd, samp) {
+  background: color-mix(in srgb, var(--y-success) 22%, transparent);
+}
+
+pre[data-copy] {
+  position: relative;
+}
+pre[data-copy] > button[data-copy-button] {
+  position: absolute;
+  inset-block-start: 0.6rem;
+  inset-inline-end: 0.6rem;
+  margin: 0;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: var(--y-pre-fg);
+  background: color-mix(in srgb, var(--y-pre-fg) 14%, transparent);
+  box-shadow: none;
+  opacity: 0.7;
+}
+pre[data-copy] > button[data-copy-button]:is(:hover, :focus-visible),
+pre[data-copy]:hover > button[data-copy-button] {
+  opacity: 1;
+  color: var(--y-pre-fg);
+  background: color-mix(in srgb, var(--y-pre-fg) 24%, transparent);
+}
+pre[data-copy] > button[data-copy-button][data-copied] {
+  opacity: 1;
+  color: var(--y-on-accent);
+  background: var(--y-accent);
+}
+
+/* Toasts: a popover, so they sit above dialogs and everything else */
+[data-toasts] {
+  position: fixed;
+  inset: auto 0 max(1rem, env(safe-area-inset-bottom)) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0 1rem;
+  list-style: none;
+  overflow: visible;
+  color: inherit;
+  background: none;
+  border: 0;
+  pointer-events: none;
+}
+[data-toasts][data-position="top"] {
+  inset: max(1rem, env(safe-area-inset-top)) 0 auto 0;
+  flex-direction: column-reverse;
+}
+[data-toasts] > li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: min(30rem, 100%);
+  margin: 0;
+  padding: 0.7rem 1.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--y-bg);
+  background: var(--y-fg);
+  border-radius: var(--y-radius-pill);
+  box-shadow: var(--y-shadow-lift);
+  pointer-events: auto;
+  cursor: pointer;
+  animation: y-toast-in 0.35s var(--y-ease) both;
+}
+[data-toasts] > li::before {
+  content: "";
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--y-toast-dot, var(--y-accent));
+}
+[data-toasts] > li[data-type="success"] { --y-toast-dot: var(--y-success); }
+[data-toasts] > li[data-type="warning"] { --y-toast-dot: var(--y-warning); }
+[data-toasts] > li[data-type="danger"] { --y-toast-dot: var(--y-danger); }
+[data-toasts] > li[data-leaving] {
+  animation: y-toast-out 0.25s var(--y-ease) both;
+}
+@keyframes y-toast-in {
+  from { opacity: 0; transform: translateY(0.75rem) scale(0.96); }
+}
+@keyframes y-toast-out {
+  to { opacity: 0; transform: translateY(0.5rem) scale(0.96); }
+}
+
+@media print {
+  [data-toasts], pre[data-copy] > button[data-copy-button] { display: none; }
 }
 
 /* ------------------------------------------------------------------ */

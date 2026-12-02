@@ -16,6 +16,7 @@ on:
     tags: ['v*'] # path filters don't apply to tag pushes
     paths:
       - yearn.css
+      - yearn.js
       - themes/**
       - scripts/build.mjs
       - scripts/themes-page.mjs

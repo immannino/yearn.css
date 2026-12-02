@@ -121,9 +121,9 @@
         <h2>One line. That's the whole setup.</h2>
       </hgroup>
       <p>Add the stylesheet to the <code>&lt;head&gt;</code> of any page. Everything else is just the HTML you already know how to write.</p>
-<pre><code>&lt;link rel="stylesheet" href="yearn.css"&gt;</code></pre>
+<pre data-copy><code>&lt;link rel="stylesheet" href="yearn.css"&gt;</code></pre>
       <p>Or straight from a CDN, no download needed:</p>
-<pre><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.1/dist/yearn.min.css"&gt;</code></pre>
+<pre data-copy><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/immannino/yearn.css@0.1.1/dist/yearn.min.css"&gt;</code></pre>
       <p>Want a different palette? Load a theme after it. A theme is just a handful of CSS variables, so you can write your own from <code>themes/_template.css</code>.</p>
 <pre><code>&lt;link rel="stylesheet" href="yearn.css"&gt;
 &lt;link rel="stylesheet" href="themes/dusk.css"&gt;</code></pre>
@@ -309,6 +309,7 @@
         <tbody>
           <tr><td><code>yearn.css</code></td><td>Readable source, loads Google Fonts</td><td>42 KB</td></tr>
           <tr><td><code>dist/yearn.min.css</code></td><td>Minified, loads Google Fonts</td><td>7.0 KB gz</td></tr>
+          <tr><td><code>yearn.js</code>, <code>dist/yearn.min.js</code></td><td>Optional copy and toast helpers</td><td>1.6 KB gz</td></tr>
           <tr><td><code>dist/yearn.core.min.css</code></td><td>Minified, bring your own fonts</td><td>6.9 KB gz</td></tr>
           <tr><td><code>themes/*.css</code></td><td>One palette each, light + dark</td><td>0.2–1.1 KB gz</td></tr>
         </tbody>
@@ -373,6 +374,36 @@
           <button disabled>Disabled</button>
         </div>
       </form>
+    </section>
+
+    <section id="helpers">
+      <hgroup>
+        <h5>Optional JS</h5>
+        <h2>Tiny helpers, <em>zero</em> setup</h2>
+        <p>One small script, no dependencies. Everything is an attribute, so there is still nothing to wire up.</p>
+      </hgroup>
+      <article>
+        <h3>Click to copy</h3>
+        <p>Put <code>data-copy</code> on anything. Install snippets above got a Copy button from <code>&lt;pre data-copy&gt;</code>.</p>
+        <p>
+          <code data-copy>yearn.ope.cool</code>
+          <button data-copy="https://yearn.ope.cool" data-copied-label="Copied!">Copy link</button>
+        </p>
+      </article>
+      <article>
+        <h3>Toasts</h3>
+        <p>Add <code>data-toast</code> to a button, or call <code>yearn.toast()</code> from your own code.</p>
+        <p>
+          <button data-toast="Saved your changes" data-toast-type="success">Success</button>
+          <button data-toast="Heads up: this is a warning" data-toast-type="warning">Warning</button>
+          <button data-toast="Something went wrong" data-toast-type="danger">Error</button>
+        </p>
+      </article>
+<pre data-copy><code>&lt;script src="yearn.js" defer&gt;&lt;/script&gt;
+
+&lt;button data-copy="hello@example.com"&gt;Copy email&lt;/button&gt;
+&lt;button data-toast="Saved" data-toast-type="success"&gt;Save&lt;/button&gt;
+&lt;script&gt;yearn.toast("Hello", { type: "info", duration: 3500 })&lt;/script&gt;</code></pre>
     </section>
 
     <section id="faq">
@@ -517,6 +548,7 @@
     </label>
     </form>
   </details>
+  <script src="yearn.js" defer></script>
   <script>
     if (matchMedia('(max-width: 40rem)').matches) document.getElementById('tweaks').open = false;
     document.querySelectorAll('#tweaks select').forEach((select) => {
